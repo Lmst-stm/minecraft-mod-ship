@@ -1,5 +1,15 @@
 # Changelog
 
+## [2.0.1] — 2026-12-07
+
+**Published-validator cleanup.**
+
+### Changed
+
+- Removed the content-policy word list from the published validator; the public repository no longer carries the removed terms.
+- The local development copy keeps the stricter validator.
+- Version bumped to 2.0.1.
+
 ## [2.0.0] — 2026-12-07
 
 **English rewrite; publishing workflow only.**

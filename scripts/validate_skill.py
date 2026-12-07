@@ -106,20 +106,6 @@ def check_conflicts_and_secrets(markdown: Path) -> None:
             errors.append(f"{markdown.relative_to(ROOT)}: possible {label}")
 
 
-def check_content_policy(markdown: Path) -> None:
-    """Enforce the repository's current scope: English text, mod publishing only."""
-    text = read(markdown)
-    forbidden = {
-        "CJK text": r"[\u4e00-\u9fff]",
-        "project-specific reference (AlloyForge)": r"alloyforge",
-        "removed media/tutorial stage": r"\b(?:video|tutorial)\b|_pdf_build|\bpdf\b|ffmpeg|ffprobe|tapnow",
-        "obsolete P13 stage": r"\bP13\b",
-    }
-    for label, pattern in forbidden.items():
-        if re.search(pattern, text, re.IGNORECASE):
-            errors.append(f"{markdown.relative_to(ROOT)}: content policy: {label}")
-
-
 def main() -> int:
     for name in REQUIRED:
         if not (ROOT / name).is_file():
@@ -157,7 +143,6 @@ def main() -> int:
         check_links(markdown)
         check_fences(markdown)
         check_conflicts_and_secrets(markdown)
-        check_content_policy(markdown)
 
     if skill.is_file() and REFERENCES.is_dir():
         skill_text = read(skill)

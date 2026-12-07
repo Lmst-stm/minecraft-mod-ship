@@ -4,7 +4,7 @@
 
 [![Validate](https://github.com/Lmst-stm/minecraft-mod-ship/actions/workflows/validate.yml/badge.svg)](https://github.com/Lmst-stm/minecraft-mod-ship/actions/workflows/validate.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Version](https://img.shields.io/badge/version-2.0.0-blue.svg)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-2.0.1-blue.svg)](CHANGELOG.md)
 [![Agent Skill](https://img.shields.io/badge/Agent%20Skill-SKILL.md-8A2BE2)](SKILL.md)
 
 ---
@@ -137,7 +137,7 @@ The CI workflow runs the same script on every push/PR. Checks:
 
 ## Version
 
-See [CHANGELOG.md](CHANGELOG.md). Current: **2.0.0**.
+See [CHANGELOG.md](CHANGELOG.md). Current: **2.0.1**.
 
 ## License
 
